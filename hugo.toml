@@ -1,0 +1,4 @@
+baseURL = 'https://lwkl.ccwu.cc/'
+locale = 'zh-cn'
+title = 'night'
+theme = "PaperMod"
