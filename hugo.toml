@@ -1,5 +1,5 @@
 baseURL = "https://lwkl.ccwu.cc/"
-languageCode = "zh-cn"
+locale = "zh-cn"
 title = "night"
 theme = "PaperMod"
 
