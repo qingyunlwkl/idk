@@ -73,20 +73,15 @@ a:hover,
     border-radius: 10px;
 }
 
-
-/* 加大首页欢迎卡片（Welcome to night's World）的宽度与内部留白 */
 .first-entry {
     width: 100% !important;
-    max-width: 1000px !important;   /* 卡片最大宽度，嫌不够宽可以继续调大比如 1150px */
-    min-height: 240px !important;   /* 卡片最小高度，让上下空间更舒展 */
-    padding: 40px 50px !important;  /* 卡片内部上下左右边距 */
-    margin: 30px auto !important;   /* 水平居中 */
-    
-    /* 顺便把透明度调低一点（0.55），让背后的二次元人物若隐若现更通透 */
+    max-width: 1000px !important;
+    min-height: 240px !important;
+    padding: 40px 50px !important;
+    margin: 30px auto !important;
     background: rgba(255, 255, 255, 0.55) !important;
 }
 
-/* 如果顺便想把整个网页主体内容区域（包含下面的文章列表）一起变宽 */
 .main {
-    max-width: 1050px !important;   /* PaperMod 默认只有 720px 左右，改大后整体更宽敞 */
+    max-width: 1050px !important;
 }
