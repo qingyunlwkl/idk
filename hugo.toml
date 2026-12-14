@@ -15,12 +15,6 @@ theme = "PaperMod"
     Content = "这里是 s1a 的二次元秘密基地 ✨ 记录游戏、折腾日常与奇思妙想~"
 
 [[menu.main]]
-  identifier = "archives"
-  name = "📅 归档"
-  url = "/archives/"
-  weight = 10
-
-[[menu.main]]
   identifier = "tags"
   name = "🏷️ 标签"
   url = "/tags/"
