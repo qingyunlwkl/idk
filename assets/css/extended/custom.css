@@ -26,8 +26,3 @@ body.dark {
     --secondary: #333333 !important; /* 摘要、日期、标签等辅助文字：炭黑 */
     color: #000000 !important;
 }
-
-/* 给文字加一点极其轻微的白色光晕，避免背景局部太暗时黑字融进背景里 */
-body {
-    text-shadow: 0 0 6px rgba(255, 255, 255, 0.7);
-}
