@@ -1,17 +1,32 @@
-body {
-    background-image: url('/images/bg.jpg') !important;
-    background-size: cover !important;
-    background-position: center center !important;
-    background-attachment: fixed !important;
-    background-repeat: no-repeat !important;
+/* 1. 单独给底层背景图片加虚化效果（不影响文字清晰度） */
+body::before {
+    content: "";
+    position: fixed;
+    top: -15px;             /* 稍微向四周扩大一点，防止模糊后边缘出现白边 */
+    left: -15px;
+    right: -15px;
+    bottom: -15px;
+    z-index: -1;             /* 放到所有文字和内容的下面 */
+    
+    background-image: url('/images/bg.jpg'); /* 如果你的图是 png，记得改后缀 */
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    
+    /* 核心参数：调整这里控制虚化程度和亮度 */
+    filter: blur(8px) brightness(0.85); /* blur数值越大越模糊，brightness调暗一点更护眼 */
 }
-{
-    background-color: rgba(255, 255, 255, 0.85); 
-    backdrop-filter: blur(8px);
+
+/* 2. 让中间的文章卡片保留轻微半透明质感，衬托文字 */
+ {
+    background-color: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(6px);
     border-radius: 12px;
     padding: 20px;
     margin-top: 20px;
 }
-{
-    background-color: rgba(29, 30, 32, 0.65);
+
+/* 暗黑模式下的半透明底色 */
+ {
+    background-color: rgba(29, 30, 32, 0.75);
 }
