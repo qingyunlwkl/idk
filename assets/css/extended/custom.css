@@ -1,32 +1,33 @@
-/* 1. 单独给底层背景图片加虚化效果（不影响文字清晰度） */
+/* 全局背景图片虚化 */
 body::before {
     content: "";
     position: fixed;
-    top: -15px;             /* 稍微向四周扩大一点，防止模糊后边缘出现白边 */
+    top: -15px;
     left: -15px;
     right: -15px;
     bottom: -15px;
-    z-index: -1;             /* 放到所有文字和内容的下面 */
+    z-index: -1;
     
-    background-image: url('/images/bg.jpg'); /* 如果你的图是 png，记得改后缀 */
+    background-image: url('/images/bg.jpg');
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
     
-    /* 核心参数：调整这里控制虚化程度和亮度 */
-    filter: blur(8px) brightness(0.85); /* blur数值越大越模糊，brightness调暗一点更护眼 */
+    /* 搭配黑色字体时，背景亮度建议设为 0.9 ~ 1.0，画面更通透 */
+    filter: blur(8px) brightness(0.95);
 }
 
-/* 2. 让中间的文章卡片保留轻微半透明质感，衬托文字 */
- {
-    background-color: rgba(255, 255, 255, 0.75);
-    backdrop-filter: blur(6px);
-    border-radius: 12px;
-    padding: 20px;
-    margin-top: 20px;
+/* 强制将网站所有主要文字、标题、摘要改为黑色 */
+:root,
+body,
+body.dark {
+    --primary: #000000 !important;   /* 标题与核心文字：纯黑 */
+    --content: #111111 !important;   /* 正文内容：深黑 */
+    --secondary: #333333 !important; /* 摘要、日期、标签等辅助文字：炭黑 */
+    color: #000000 !important;
 }
 
-/* 暗黑模式下的半透明底色 */
- {
-    background-color: rgba(29, 30, 32, 0.75);
+/* 给文字加一点极其轻微的白色光晕，避免背景局部太暗时黑字融进背景里 */
+body {
+    text-shadow: 0 0 6px rgba(255, 255, 255, 0.7);
 }
