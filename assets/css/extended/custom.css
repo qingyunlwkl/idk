@@ -85,3 +85,15 @@ a:hover,
 .main {
     max-width: 1050px !important;
 }
+
+/* 让文章封面图按原始比例完整显示，不再被强制裁成矮扁条 */
+.entry-cover img {
+    height: auto !important;
+    max-height: 450px !important;   /* 限制最大高度防止竖图太占屏幕，想看全图可改成 none */
+    width: auto !important;
+    max-width: 100% !important;
+    object-fit: contain !important; /* 完整展示图片全部内容，绝不裁切边缘 */
+    margin: 0 auto !important;      /* 图片居中对齐 */
+    display: block !important;
+    border-radius: 12px !important;
+}

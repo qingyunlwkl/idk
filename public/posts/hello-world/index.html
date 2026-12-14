@@ -5,12 +5,12 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="noindex, nofollow">
-<title>suka blyat | night</title>
-<meta name="keywords" content="">
-<meta name="description" content="suka blyat - night">
+<title>一些话... | night</title>
+<meta name="keywords" content="二次元, 折腾日记">
+<meta name="description" content="没啥好写的">
 <meta name="author" content="">
 <link rel="canonical" href="http://localhost:1313/posts/hello-world/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.e151c0d536729a7fdaa31000b602b520d54e33db99f720a2a9f69033e2356008.css" integrity="sha256-4VHA1TZymn/aoxAAtgK1INVOM9uZ9yCiqfaQM&#43;I1YAg=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.2f4f8a94073be0f6699de6a721229f95f52ff54d1a27de3fd70310a0a39ed533.css" integrity="sha256-L0&#43;KlAc74PZpneanISKflfUv9U0aJ94/1wMQoKOe1TM=" rel="preload stylesheet" as="style">
 <link rel="icon" href="http://localhost:1313/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1313/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1313/favicon-32x32.png">
@@ -83,18 +83,52 @@
   <header class="post-header">
     
     <h1 class="post-title entry-hint-parent">
-      suka blyat
+      一些话...
     </h1>
+    <div class="post-description">
+      没啥好写的
+    </div>
     <div class="post-meta">
 
-<span title='2026-12-14T18:59:30+08:00'>December 14, 2026</span>&nbsp;·&nbsp;<span>0 min</span>
+<span title='2026-12-14T20:20:00+08:00'>December 14, 2026</span>&nbsp;·&nbsp;<span>1 min</span>
 
 </div>
   </header> 
+<figure class="entry-cover">
+        <img loading="eager" fetchpriority="high" decoding="async" src="http://localhost:1313/images/HU_MN2jakAAVZcw.jpg" alt="">
+        
+</figure>
 
+  <div class="post-content md-content"><p>一直想拥有一个完全属于自己的网络角落，用来记录日常、分享兴趣与折腾技术的过程。这两天终于把这个想法付诸实践，从最初的概念摸索到最终成功上线，整个过程比想象中更有成就感，也踩了不少坑。</p>
+<ol>
+<li>技术选型：轻量</li>
+</ol>
+<p>在决定建站之初，我对比了动态网站（如 WordPress）与静态网站生成器的差异。考虑到维护成本、服务器开销以及访问速度，最终选择了 Hugo + GitHub + Cloudflare Pages 的纯静态方案：
+• 零服务器成本：代码托管在 GitHub，通过 Cloudflare Pages 自动构建并部署，完全免费且自带全球 CDN 加速，省去了购买云服务器与繁琐环境配置的麻烦。
+• 写作体验纯粹：在本地电脑直接用 Markdown 写文章，配合编辑器，写完推送到仓库就能自动更新网页，非常适合专注于内容本身。</p>
+<ol start="2">
+<li>踩坑与解决：唉，就一个空格都让我找了半天才删掉，VS Code真fw</li>
+</ol>
+<p>看似“几分钟上线”的流程，实际动手时才发现处处是细节：
+• 环境与网络问题：在本地初始化 Hugo 项目、下载 PaperMod 主题以及使用 Git 推送代码时，经常会遇到网络超时或代理设置冲突的情况。学会正确配置 Git 代理以及理解主题目录结构（如 themes 文件夹与 hugo.toml 的对应关系），是跨过的第一道门槛。
+• 云端构建报错：本地预览一切正常，推上 Cloudflare Pages 却构建失败。排查后才发现是因为默认的 Hugo 版本过旧，或者主题文件没有正确拉取。在环境变量中指定正确的 HUGO_VERSION 并确认主题文件完整上传后，绿色的“Success”终于亮起。
+• 域名清理与绑定：将域名重新用于博客时，需要先清理掉旧的 DNS 解析记录并解除原有的项目绑定，重新配置 CNAME 指向后，看到自定义域名顺利加载 HTTPS 页面时，那种“真正拥有了一个网站”的实感才算完整。</p>
+<ol start="3">
+<li>视觉定制：我觉得看着还行</li>
+</ol>
+<p>默认的简洁版面虽然耐看，但总想融入一点个人特色。通过自定义 custom.css，我花了不少时间微调网页的外观：
+• 加上了喜欢的二次元风格背景图，并反复测试模糊度（blur）与亮度（brightness），确保背景美观的同时不会干扰文字阅读。
+• 去掉了默认的半透明卡片底色，调整字体颜色与主页欢迎卡片的内边距（padding）和宽度，让整体视觉更加通透协调。</p>
+<p>写在最后</p>
+<p>第一次搭建网站最大的收获，不只是拥有了一个网址，而是亲手把“本地文件 -&gt; 代码托管 -&gt; 自动化部署 -&gt; 域名解析”这整条链路走通的过程。技术工具只是载体，接下来更重要的是持续输出，让这个小小的空间慢慢丰富起来。</p>
+
+
+  </div>
 
   <footer class="post-footer">
     <ul class="post-tags">
+      <li><a href="http://localhost:1313/tags/%E4%BA%8C%E6%AC%A1%E5%85%83/">二次元</a></li>
+      <li><a href="http://localhost:1313/tags/%E6%8A%98%E8%85%BE%E6%97%A5%E8%AE%B0/">折腾日记</a></li>
     </ul>
 
   </footer>
