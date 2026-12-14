@@ -1,4 +1,4 @@
-/* 全局背景图片虚化 */
+/* 1. 二次元背景图（虚化程度调低一点，保留动漫插画的色彩氛围） */
 body::before {
     content: "";
     position: fixed;
@@ -7,22 +7,68 @@ body::before {
     right: -15px;
     bottom: -15px;
     z-index: -1;
-    
     background-image: url('/images/bg.jpg');
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
-    
-    /* 搭配黑色字体时，背景亮度建议设为 0.9 ~ 1.0，画面更通透 */
-    filter: blur(8px) brightness(0.95);
+    filter: blur(4px) brightness(0.95); /* 4px 轻度虚化，既能看清二次元背景又不抢文字 */
 }
 
-/* 强制将网站所有主要文字、标题、摘要改为黑色 */
+/* 2. 全局黑色文字 + 樱花粉/天蓝色高亮变量 */
 :root,
 body,
 body.dark {
-    --primary: #000000 !important;   /* 标题与核心文字：纯黑 */
-    --content: #111111 !important;   /* 正文内容：深黑 */
-    --secondary: #333333 !important; /* 摘要、日期、标签等辅助文字：炭黑 */
-    color: #000000 !important;
+    --primary: #1a1a1a !important;     /* 标题：高级炭黑 */
+    --content: #222222 !important;     /* 正文：深黑 */
+    --secondary: #555555 !important;   /* 辅助信息：深灰 */
+    --theme: rgba(255, 255, 255, 0.65) !important;
+    --entry: rgba(255, 255, 255, 0.72) !important; /* 文章卡片半透明白底 */
+    --border: rgba(255, 182, 193, 0.6) !important; /* 淡淡的樱花粉边框 */
+    color: #1a1a1a !important;
+}
+
+/* 3. 文章列表卡片：二次元亚克力圆角 + 悬停Q弹上浮效果 */
+.post-entry,
+.first-entry {
+    background: rgba(255, 255, 255, 0.72) !important;
+    backdrop-filter: blur(12px) saturate(150%) !important;
+    border-radius: 18px !important;
+    border: 1.5px solid rgba(255, 255, 255, 0.85) !important;
+    box-shadow: 0 8px 24px rgba(255, 154, 158, 0.15) !important;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+}
+
+/* 鼠标悬停在文章卡片上时：微微上浮 + 樱花粉发光边框 */
+.post-entry:hover {
+    transform: translateY(-5px) scale(1.01) !important;
+    border-color: #ff85a2 !important;
+    box-shadow: 0 12px 30px rgba(255, 133, 162, 0.3) !important;
+}
+
+/* 4. 文章详情页也加上半透明磨砂底板，防止阅读长文时眼睛疲劳 */
+.post-single {
+    background: rgba(255, 255, 255, 0.78) !important;
+    backdrop-filter: blur(14px) !important;
+    border-radius: 20px !important;
+    padding: 28px !important;
+    border: 1.5px solid rgba(255, 255, 255, 0.9) !important;
+}
+
+/* 5. 超链接与菜单悬停变成二次元樱花粉 */
+a:hover,
+.menu a:hover {
+    color: #ff5e8e !important;
+    transition: color 0.2s ease;
+}
+
+/* 6. 自定义网页右侧滚动条（改成可爱的粉色渐变圆角条） */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.3);
+}
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #ff9a9e 0%, #fecfef 100%);
+    border-radius: 10px;
 }
