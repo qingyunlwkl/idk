@@ -1,4 +1,27 @@
-baseURL = 'https://lwkl.ccwu.cc/'
-locale = 'zh-cn'
-title = 'night'
+baseURL = "https://lwkl.ccwu.cc/"
+languageCode = "zh-cn"
+title = "night"
 theme = "PaperMod"
+
+[params]
+  defaultTheme = "light" # 固定浅色模式，完美配合亚克力白底和黑色文字
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+
+  [params.homeInfoParams]
+    Title = "Welcome to night's World (｡･ω･｡)ﾉ♡"
+    Content = "这里是 s1a 的二次元秘密基地 ✨ 记录游戏、折腾日常与奇思妙想~"
+
+[[menu.main]]
+  identifier = "archives"
+  name = "📅 归档"
+  url = "/archives/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "tags"
+  name = "🏷️ 标签"
+  url = "/tags/"
+  weight = 20
